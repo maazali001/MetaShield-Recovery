@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛡️ MetaShield Recovery — High-Converting Agency Landing Page
 
-## Getting Started
+A modern, dark-mode concept landing page built for a high-ticket Meta account recovery agency. Designed with a premium glassmorphism aesthetic, cursor-following spotlight cards, scroll-linked animations, and an interactive WhatsApp lead-capture workflow.
 
-First, run the development server:
+> **Note:** This is a frontend portfolio showcase using placeholder/demo branding and illustrative case data.
+
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-FF0055?style=for-the-badge&logo=framer)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
+
+## ✨ Key Features
+
+- **Animated Aurora & Grid Background:** Subtle drifting ambient orbs paired with a radial-masked tech grid.
+- **Cursor-Following Spotlight Cards:** Custom radial glow tracks mouse movement across service, pricing, and team cards.
+- **Top Scroll Progress Bar:** Smooth spring-based reading progress indicator powered by Framer Motion (`useScroll` + `useSpring`).
+- **Interactive 2-Step Case Checker:** Visitors pick their platform and issue to pre-fill the contact form automatically.
+- **Synced "How It Works" + Case Dossier:** Vertical stepper with an animated progress rail synced to a sticky illustrative case timeline card.
+- **Live WhatsApp Packet Preview:** Contact form with animated gradient border glow, real-time message draft preview, and one-click WhatsApp launch.
+- **Single-File Config (`data/siteConfig.ts`):** Easily swap brand name, services, pricing, team members, FAQs, and WhatsApp details from one file.
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Language:** TypeScript
+
+## 🚀 Getting Started
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
