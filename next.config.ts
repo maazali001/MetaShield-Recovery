@@ -1,14 +1,12 @@
 import type { NextConfig } from "next";
 
+const isMobile = process.env.BUILD_TARGET === "mobile";
+
 const nextConfig: NextConfig = {
-  output: "export",
-  basePath: "",
-  assetPrefix: "./",
+  ...(isMobile ? { output: "export", assetPrefix: "./" } : {}),
   images: {
     unoptimized: true,
   },
-  cacheComponents: false,
-  partialPrefetching: false,
 };
 
 export default nextConfig;
