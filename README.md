@@ -1,3 +1,5 @@
+Get Full Source Code (Web + Android APK): [https://alimazz.gumroad.com/l/metashield-recovery]
+
 # MetaShield Recovery — Web & Android (Capacitor) App
 
 A modern Next.js (App Router) and Tailwind CSS application packaged as a native Android APK using Capacitor.
